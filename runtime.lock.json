@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "pending",
+  "state": "locked",
   "backend": {
     "repository": "theatrus/chatstronomy",
     "tag": "v0.4.14",
-    "runtime_manifest_sha256": null
+    "runtime_manifest_sha256": "d5e501498d89c24995c7645ed74dc35500f44161de739bdbee25345a47e81372"
   },
   "protocols": {
     "direct": 1,
